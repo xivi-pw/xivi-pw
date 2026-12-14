@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://media.discordapp.net/attachments/1470195552183648402/1558981860410007643/2.png?ex=6adde540&is=6adc93c0&hm=476d66eed72e1a8cc2478857c3d140353906ffc228e0ed8df3db6090eccfe255&=&format=webp&quality=lossless" alt="Typing SVG" />
+# <img src="https://media.discordapp.net/attachments/1470195552183648402/1558981860410007643/2.png?ex=6b207900&is=6b1f2780&hm=f50ea3cf51b9b5d04993d7cc496e6949d29d3ad433e4df9a15f97a18c2737bf9&format=webp&quality=lossless" alt="Typing SVG" />
 
 ### *Aspiring Security Researcher • Code Enthusiast • Digital Explorer*
 
