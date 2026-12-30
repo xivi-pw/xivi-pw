@@ -2,7 +2,7 @@
 
 # <img src="https://media.discordapp.net/attachments/1470195552183648402/1558981860410007643/2.png?ex=6b3639c0&is=6b34e840&hm=ad40c726a670fa45fc0c98f671620174dc94514ce9dfc15adf70ce52806fe28c&format=webp&quality=lossless" alt="Banner" />
 
-### *Aspiring Security Researcher • Code Enthusiast • Digital Explorer*
+### *Security Researcher • Code Enthusiast • Digital Explorer*
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=115400&center=true&vCenter=true&width=435&lines=Welcome+to+my+coding+journey!;Red+Team+Practitioner;Reverse+Engineering+Explorer;Web+Developer" alt="Typing SVG" />
 
